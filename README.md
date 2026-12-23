@@ -85,6 +85,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+![image alt](https://github.com/pkpravinkumar231-stack/Exp-4--Mux-Demux/blob/7720d48d68fa87716f8b7e2112f3363a0fed42cc/Screenshot%202026-12-23%20222420.png)
 
 ## Viva-Voce Questions
 
